@@ -1,4 +1,4 @@
-<p>recover password<br />
+# Recover Password
 <br />
 </p>
 <p><strong>Note : Before rebooting the system you must fully shutdown the system first (no hybernation or fast shutdown ) to get the process work properly.</strong></p>
